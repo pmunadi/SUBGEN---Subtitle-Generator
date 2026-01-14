@@ -1,0 +1,5 @@
+{
+  "name": "SUBGEN - CapCut Subtitle Generator",
+  "description": "A professional web-based tool to extract, generate, and translate subtitles from CapCut JSON project files with multi-format export options.",
+  "requestFramePermissions": []
+}
